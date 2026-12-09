@@ -20,7 +20,7 @@ on:
       OP_rootfs:
         description: '预设镜像大小'     
         required: false
-        default: '600' 
+        default: '800' 
         type: string
 
       OP_author:
